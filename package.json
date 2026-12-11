@@ -1,0 +1,1 @@
+{"name":"qa-144215-git","version":"1.0.0","private":true,"scripts":{"build":"node qa-build.cjs"}}
